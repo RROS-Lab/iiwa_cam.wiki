@@ -2,4 +2,4 @@
 
 
 1. [kuka setup tutorial](Setup-Kuka-ROS-Environment): Setup environment for ROS on Kuka
-1. [iiwa_cam packge](iiwa_cam-Package-&-KUKA-Class): Impelements common functions for controlling the KUKA manipulator through ROS C++
+1. [iiwa_cam packge](Kuka-Class): Impelements common functions for controlling the KUKA manipulator through ROS C++
