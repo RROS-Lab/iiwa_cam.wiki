@@ -1,4 +1,3 @@
-# Kuka ROS Tutorial - Setup
 ## Preparation
 
 This system requires 2 computers (Windows + Ubuntu). 
