@@ -9,24 +9,15 @@
 The Kuka class impelements common functions for controlling the KUKA manipulator through ROS C++
 
 **APIs of the cam::Kuka Class:**
-- [API Reference](./wiki/KukaClassReference.md)
+- [API Reference](Kuka-Class-API-Reference)
 
 **Source File:**   
-- [iiwa.hpp](./include/iiwa_cam/iiwa.hpp): definition and implementation of the cam::Kuka class
-
-**Demo Files:** 
-- [cartesian_lin_drop_pose_control_node.cpp](./src/demo/cartesian_lin_drop_pose_control_node.cpp):  move kuka linearly assigned by a droppable cartesian space goal  
-- [cartesian_lin_pose_control_node.cpp](./src/demo/cartesian_lin_pose_control_node.cpp):  move kuka linearly assigned by a cartesian space goal  
-- [cartesian_ptp_drop_pose_control_node.cpp](./src/demo/cartesian_ptp_drop_pose_control_node.cpp):  move kuka point to point assigned by a droppable cartesian space goal  
-- [cartesian_ptp_pose_control_node.cpp](./src/demo/cartesian_ptp_pose_control_node.cpp):  move kuka point to point assigned by a cartesian space goal  
-- [cartesian_spline_node.cpp](./src/demo/cartesian_spline_node.cpp):  move robot along a trajectory in cartesian space  
-- [get_frames_node.cpp](./src/demo/get_frames_node.cpp): move robot to pre-set points using cam::Kuka::get_recorded_frames
-- [joint_pose_control_node.cpp](./src/demo/joint_pose_control_node.cpp):  move kuka point to point assigned by a joint space goal
+- [iiwa.hpp](https://github.com/RROS-Lab/iiwa_cam/blob/master/iiwa_cam/include/iiwa_cam/iiwa.hpp): definition and implementation of the cam::Kuka class
 
 ## Microservice List
-- [MoveIt! - RViz Support Services](./wiki/KukaMicroservices.md#moveit---rviz-support-services)
-- [End Effector State Services ](./wiki/KukaMicroservices.md#end-effector-state-services)
-- [Services from Original iiwa_stack](./wiki/KukaMicroservices.md#services-from-original-iiwastack)
+- [MoveIt! - RViz Support Services](Microservices#moveit---rviz-support-services)
+- [End Effector State Services ](Microservices#end-effector-state-services)
+- [Services from Original iiwa_stack](Microservices#services-from-original-iiwastack)
 
 
 ## Dependencies
