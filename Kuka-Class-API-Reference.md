@@ -117,7 +117,7 @@ EndEffectorState &end_effector_state()
 
 Get the End Effector State object of this kuka, which allows recording path and getting the real time cartesian position
 
-See usage at [End Effector State Services](./KukaMicroservices.md#end-effector-state-services) 
+See usage at [End Effector State Services](Microservices#end-effector-state-services) 
 
 
 ---   
