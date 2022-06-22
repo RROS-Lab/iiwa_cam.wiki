@@ -13,11 +13,11 @@
 ## MoveIt! - RViz Support Services
 
  - **Service 1**: `moveit_rviz_state_receiver_service`  
-   **Source File**: [moveit_rviz_state_receiver_service.cpp](../src/utilities/moveit_rviz_state_receiver_service.cpp)  
+   **Source File**: [moveit_rviz_state_receiver_service.cpp](https://github.com/RROS-Lab/iiwa_cam/blob/master/iiwa_cam/src/utilities/moveit_rviz_state_receiver_service.cpp)  
    **Description**: Get joint position from real robot (specified by robot name) and visualize the state on RVIZ
 
  - **Service 2**: `moveit_rviz_exec_service`  
-   **Source File**: [moveit_rviz_exec_service.cpp](../src/utilities/moveit_rviz_exec_service.cpp)  
+   **Source File**: [moveit_rviz_exec_service.cpp](https://github.com/RROS-Lab/iiwa_cam/blob/master/iiwa_cam/src/utilities/moveit_rviz_exec_service.cpp)  
    **Description**: Get joint space trajectory plan by moveit, execute it (require specifying robot name)
 
 
@@ -56,7 +56,7 @@
 ## End Effector State Services 
 
  - **Service**: `end_effector_state_service`  
- - **Source File**: [end_effector_state_service.cpp](../src/utilities/end_effector_state_service.cpp)  
+ - **Source File**: [end_effector_state_service.cpp](https://github.com/RROS-Lab/iiwa_cam/blob/master/iiwa_cam/src/utilities/end_effector_state_service.cpp)  
  - **Run the microservice**:  
     `rosrun iiwa_cam end_effector_state_service [robot1 name] [robot2 name] ...`  
 
