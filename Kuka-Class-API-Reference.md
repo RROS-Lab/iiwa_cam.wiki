@@ -4,31 +4,31 @@
 
 - Member Functions
   - Setting Velocity, Acceleration and Jerk
-    - [set_vel_acc_drop](#setvelaccdrop)
-    - [set_vel_acc_lin_drop](#setvelacclindrop)
-    - [set_vel_acc](#setvelacc)
-    - [set_cart_traj_vel_acc](#setcarttrajvelacc)
+    - [set_vel_acc_drop](#set_vel_acc_drop)
+    - [set_vel_acc_lin_drop](#set_vel_acc_lin_drop)
+    - [set_vel_acc](#set_vel_acc)
+    - [set_cart_traj_vel_acc](#set_cart_traj_vel_acc)
     
   - Getting Frames from Pendant
-    - [get_recorded_frames](#getrecordedframes)
+    - [get_recorded_frames](#get_recorded_frames)
 
   - Recording Path of the End Effector
-    - [end_effector_state](#endeffectorstate)
+    - [end_effector_state](#end_effector_state)
 
   - Moving Manipulator to A Goal Position
-    - [move_joint_ptp](#movejointptp)
-    - [move_joint_ptp_drop](#movejointptpdrop)
-    - [move_cart_ptp](#movecartptp)
-    - [move_cart_ptp_drop](#movecartptpdrop)
-    - [move_cart_lin](#movecartlin)
-    - [move_cart_lin_drop](#movecartlindrop)
+    - [move_joint_ptp](#move_joint_ptp)
+    - [move_joint_ptp_drop](#move_joint_ptp_drop)
+    - [move_cart_ptp](#move_cart_ptp)
+    - [move_cart_ptp_drop](#move_cart_ptp_drop)
+    - [move_cart_lin](#move_cart_lin)
+    - [move_cart_lin_drop](#move_cart_lin_drop)
 
   - Moving Manipulator along A Trajectory
-    - [exe_cart_traj](#execarttraj)
-    - [exe_joint_traj](#exejointtraj)
+    - [exe_cart_traj](#exe_cart_traj)
+    - [exe_joint_traj](#exe_joint_traj)
 
   - Other Settings
-    - [set_printer](#setprinter)
+    - [set_printer](#set_printer)
 
 - Implementation of the Kuka Class
   - [More about Kuka Class](https://github.com/RROS-Lab/iiwa_cam/blob/master/iiwa_cam/wiki/KukaClassDetails.md)
