@@ -17,7 +17,7 @@ The Kuka class impelements common functions for controlling the KUKA manipulator
 ## Microservice List
 - [MoveIt! - RViz Support Services](Microservices#moveit---rviz-support-services)
 - [End Effector State Services ](Microservices#end-effector-state-services)
-- [Special Services of iiwa_stack_cam](KukaMicroservices#special-services-of-iiwastackcam)
+- [Special Services of iiwa_stack_cam](Microservices#special-services-of-iiwastackcam)
 - [Services from Original iiwa_stack](Microservices#services-from-original-iiwastack)
 
 
