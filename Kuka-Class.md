@@ -1,8 +1,8 @@
 
 ## Content  
 1. [Kuka Class](#kuka-class)
-1. [Kuka with MoveIt!](wiki/KukaMoveIt.md)
-1. [Microservices](./wiki/KukaMicroservices.md)
+1. [Kuka with MoveIt!](wiki/KukaMoveIt)
+1. [Microservices](./wiki/Microservices)
 1. [Dependencies](#dependencies)
 
 ## Kuka Class 
