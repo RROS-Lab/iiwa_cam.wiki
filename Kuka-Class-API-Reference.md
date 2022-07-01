@@ -251,7 +251,7 @@ Move robot along a trajectory in joint space
 - `stiffX, stiffY, stiffZ`: stiffness on X, Y, and Z, (0.1 ~ 5000)
 - `dampX, dampY, dampZ`: damping on X, Y, and Z, (0.1 ~ 1.0)
 
-**Demo File:** [moveit_rviz_exec_service.cpp](../src/utilities/moveit_rviz_exec_service.cpp)
+**Demo File:** [moveit_rviz_exec_service.cpp](https://github.com/RROS-Lab/iiwa_cam/blob/master/iiwa_cam/src/utilities/moveit_rviz_exec_service.cpp)
 
 ---   
 
